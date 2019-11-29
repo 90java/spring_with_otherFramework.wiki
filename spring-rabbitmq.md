@@ -1,0 +1,1 @@
+文档地址：https://docs.spring.io/spring-amqp/
